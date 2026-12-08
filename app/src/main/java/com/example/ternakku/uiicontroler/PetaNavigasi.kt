@@ -1,17 +1,18 @@
 package com.example.ternakku.uicontroller
-
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.dimensionResource
-import androidx.compose.ui.res.stringResource
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.ternakku.R
-import com.example.ternakku.uicontroller.route.*
+import androidx.navigation.navArgument
+import com.example.ternakku.uiicontroler.route.DestinasiDetail
+import com.example.ternakku.uiicontroler.route.DestinasiEntry
+import com.example.ternakku.uiicontroler.route.DestinasiHome
+import com.example.ternakku.uiicontroler.route.DestinasiLogin
+import com.example.ternakku.uiicontroler.route.DestinasiRegister
+import com.example.ternakku.view.HalamanDetail
+import com.example.ternakku.view.HalamanEdit
+import com.example.ternakku.view.HalamanEntry
 import com.example.ternakku.view.HalamanHome
 import com.example.ternakku.view.HalamanLogin
 import com.example.ternakku.view.HalamanRegister
@@ -39,11 +40,29 @@ fun PetaNavigasi() {
         }
         composable(DestinasiHome.route) {
             HalamanHome(
-                onTambah = { },
-                onDetail = { },
+                onTambah = { navController.navigate(DestinasiEntry.route) },
+                onDetail = { id -> navController.navigate("${DestinasiDetail.route}/$id") },
                 onLogout = { navController.navigate(DestinasiLogin.route) { popUpTo(DestinasiHome.route) { inclusive = true } }
                 }
             )
+        }
+        composable(DestinasiEntry.route) {
+            HalamanEntry(onBack = { navController.popBackStack() })
+        }
+        composable(
+            DestinasiDetail.routeWithArgs,
+            arguments = listOf(navArgument("id") { type = NavType.IntType })
+        ) {
+            HalamanDetail(
+                onBack = { navController.popBackStack() },
+                onEdit = { id -> navController.navigate("${DestinasiEdit.route}/$id") }
+            )
+        }
+        composable(
+            DestinasiEdit.routeWithArgs,
+            arguments = listOf(navArgument("id") { type = NavType.IntType })
+        ) {
+            HalamanEdit(onBack = { navController.popBackStack() })
         }
     }
 }
