@@ -34,4 +34,5 @@
     <string name="gagal_memuat">Gagal memuat data</string>
     <string name="input_tidak_valid">Periksa kembali isian Anda</string>
     <string name="gagal_koneksi">Tidak dapat terhubung ke server</string>
+    <string name="aturan_register">Username min. 3 karakter tanpa spasi, email valid, password min. 8 karakter</string>
 </resources>
