@@ -26,3 +26,11 @@ class ContainerApp(context: Context) {
     val repositoryHewan = RepositoryHewan(api, tokenManager)
 }
 
+class AplikasiTernak : Application() {
+    lateinit var container: ContainerApp
+
+    override fun onCreate() {
+        super.onCreate()
+        container = ContainerApp(this)
+    }
+}
