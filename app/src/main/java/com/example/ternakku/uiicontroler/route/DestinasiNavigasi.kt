@@ -21,3 +21,20 @@ object DestinasiHome : DestinasiNavigasi {
     override val route = "home"
     override val titleRes = R.string.daftar_ternak
 }
+
+object DestinasiEntry : DestinasiNavigasi {
+    override val route = "entry"
+    override val titleRes = R.string.tambah_ternak
+}
+
+object DestinasiDetail : DestinasiNavigasi {
+    override val route = "detail"
+    override val titleRes = R.string.detail_ternak
+    val routeWithArgs = "$route/{id}"
+}
+
+object DestinasiEdit : DestinasiNavigasi {
+    override val route = "edit"
+    override val titleRes = R.string.edit_ternak
+    val routeWithArgs = "$route/{id}"
+}
