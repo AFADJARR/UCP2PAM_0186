@@ -27,6 +27,10 @@
     <string name="batal">Batal</string>
     <string name="kembali">Kembali</string>
     <string name="coba_lagi">Coba lagi</string>
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_terjual">Terjual</string>
+    <string name="aturan_ternak">Nama dan jenis wajib diisi, harga lebih dari 0, tanggal format YYYY-MM-DD</string>
+    <string name="format_baris">%1$s: %2$s</string>
 
     <string name="konfirmasi_hapus">Yakin ingin menghapus data ini?</string>
     <string name="data_kosong">Belum ada data ternak</string>
