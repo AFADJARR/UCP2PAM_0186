@@ -33,4 +33,5 @@
     <string name="memuat">Memuat…</string>
     <string name="gagal_memuat">Gagal memuat data</string>
     <string name="input_tidak_valid">Periksa kembali isian Anda</string>
+    <string name="gagal_koneksi">Tidak dapat terhubung ke server</string>
 </resources>
