@@ -13,7 +13,7 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ternakku.R
-
+import com.example.ternakku.modeldata.DataHewan
 import com.example.ternakku.viewmodel.*
 
 @Composable
@@ -86,6 +86,22 @@ fun HalamanHome(
                 }
                 else -> Text(stringResource(R.string.memuat))
             }
+        }
+    }
+}
+
+@Composable
+fun KartuHewan(hewan: DataHewan, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        elevation = CardDefaults.cardElevation(dimensionResource(R.dimen.elevasi_kartu)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(modifier = Modifier.padding(dimensionResource(R.dimen.padding_medium))) {
+            Text(hewan.nama, style = MaterialTheme.typography.titleMedium)
+            Text(hewan.jenis)
+            Text(stringResource(R.string.format_harga, hewan.harga))
+            Text(hewan.status)
         }
     }
 }
