@@ -62,4 +62,22 @@ fun HalamanDetail(
             }
         }
     }
+
+    if (tampilDialog) {
+        AlertDialog(
+            onDismissRequest = { tampilDialog = false },
+            text = { Text(stringResource(R.string.konfirmasi_hapus)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    tampilDialog = false
+                    viewModel.hapus()
+                }) { Text(stringResource(R.string.hapus)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { tampilDialog = false }) {
+                    Text(stringResource(R.string.batal))
+                }
+            }
+        )
+    }
 }
