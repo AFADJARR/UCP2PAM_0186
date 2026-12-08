@@ -32,4 +32,25 @@ class EditViewModel(
             }
         }
     }
+
+    fun ubahForm(form: FormHewan) {
+        uiState = uiState.copy(form = form, pesan = null, pesanRes = null)
+    }
+
+    fun simpan() {
+        val request = uiState.form.keRequest()
+        if (request == null) {
+            uiState = uiState.copy(pesanRes = R.string.aturan_ternak)
+            return
+        }
+        viewModelScope.launch {
+            uiState = uiState.copy(isLoading = true)
+            uiState = try {
+                repository.ubah(id, request)
+                uiState.copy(isLoading = false, selesai = true)
+            } catch (e: Exception) {
+                uiState.gagal(e)
+            }
+        }
+    }
 }
