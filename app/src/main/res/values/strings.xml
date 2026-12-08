@@ -15,4 +15,22 @@
     <string name="edit_ternak">Edit Ternak</string>
     <string name="cari">Cari nama atau jenis</string>
 
+    <string name="nama">Nama</string>
+    <string name="jenis">Jenis</string>
+    <string name="tanggal_lahir">Tanggal lahir (YYYY-MM-DD)</string>
+    <string name="harga">Harga</string>
+    <string name="status">Status</string>
+
+    <string name="simpan">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="hapus">Hapus</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+    <string name="coba_lagi">Coba lagi</string>
+
+    <string name="konfirmasi_hapus">Yakin ingin menghapus data ini?</string>
+    <string name="data_kosong">Belum ada data ternak</string>
+    <string name="memuat">Memuat…</string>
+    <string name="gagal_memuat">Gagal memuat data</string>
+    <string name="input_tidak_valid">Periksa kembali isian Anda</string>
 </resources>
