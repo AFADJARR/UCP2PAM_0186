@@ -9,5 +9,10 @@
     <string name="password">Password</string>
     <string name="belum_punya_akun">Belum punya akun? Daftar</string>
 
+    <string name="daftar_ternak">Daftar Ternak</string>
+    <string name="tambah_ternak">Tambah Ternak</string>
+    <string name="detail_ternak">Detail Ternak</string>
+    <string name="edit_ternak">Edit Ternak</string>
+    <string name="cari">Cari nama atau jenis</string>
 
 </resources>
