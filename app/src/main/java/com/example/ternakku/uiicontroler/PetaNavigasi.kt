@@ -12,6 +12,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.ternakku.R
 import com.example.ternakku.uicontroller.route.*
+import com.example.ternakku.view.HalamanHome
 import com.example.ternakku.view.HalamanLogin
 import com.example.ternakku.view.HalamanRegister
 
@@ -37,11 +38,11 @@ fun PetaNavigasi() {
             )
         }
         composable(DestinasiHome.route) {
-            Text(
-                stringResource(R.string.daftar_ternak),
-                modifier = Modifier
-                    .statusBarsPadding()
-                    .padding(dimensionResource(R.dimen.padding_large))
+            HalamanHome(
+                onTambah = { },
+                onDetail = { },
+                onLogout = { navController.navigate(DestinasiLogin.route) { popUpTo(DestinasiHome.route) { inclusive = true } }
+                }
             )
         }
     }
